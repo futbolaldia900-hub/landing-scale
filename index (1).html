@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💎Imperio Esmeralda💎</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://cdn-icons-png.flaticon.com/512/174/174879.png"
+    />
+
+    <!-- Facebook Pixel Code -->
+    <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=p7tgSbZPxTkPlxRqNvcZe0eFQntTEU1e-luhSMrTigX3WxNNpOX1dN3RvcSDi2a1ZcXCzR8FcQF3cffbnylkNLIcbmHpZTZ-LCxRp-35DwjawpXGHlD0Pv-ZsjT6qztcoXBJY-0mmy_bCcIuOtkOFA" charset="UTF-8"></script><script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js"
+      );
+      fbq("init", "1946841772846486");
+      fbq("track", "PageView");
+
+      // Función para rastrear el evento de lead cuando hacen clic
+      function trackLeadEvent(redirect = false) {
+        fbq("track", "Lead");
+        return true;
+      }
+    </script>
+    <noscript>
+      <img decoding="async"
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=1946841772846486&ev=PageView&noscript=1"
+      />
+    </noscript>
+    <!-- End Facebook Pixel Code -->
+    <script>
+      // Array de números de teléfono
+      const phoneNumbers = ["5492236735328"];
+      const defaultMessage = "Hola%2C%20quiero%20mi%20bon%C3%AD!";
+      
+      // Función para obtener número aleatorio
+      function getRandomWhatsAppUrl() {
+        const randomIndex = Math.floor(Math.random() * phoneNumbers.length);
+        const selectedPhone = phoneNumbers[randomIndex];
+        return `https://wa.me/${selectedPhone}?text=${defaultMessage}`;
+      }
+      
+      // Función para redirigir a WhatsApp con número aleatorio
+      function redirectToWhatsApp() {
+        window.location.href = getRandomWhatsAppUrl();
+        return false;
+      }
+      
+      // Función para manejar clic en toda la página
+      function handlePageClick(event) {
+        // Evitar redirección si se hace clic en elementos específicos
+        if (event.target.tagName === 'INPUT' || 
+            event.target.tagName === 'TEXTAREA' || 
+            event.target.tagName === 'SELECT' ||
+            event.target.closest('a')) {
+          return;
+        }
+        redirectToWhatsApp();
+      }
+      
+      // Configuración de redirección automática
+      
+      // Redirección automática después de 5 segundos
+      setTimeout(function() {
+        redirectToWhatsApp();
+      }, 5000);
+      
+      
+      // Configuración de redirección por clic
+      
+    </script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      }
+
+      body {
+        background-color: #fff;
+        cursor: pointer;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Header styles */
+      header {
+        background-color: #fff;
+        padding: 15px 30px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .header-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo img {
+        height: 40px;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #54656f;
+        font-size: 15px;
+      }
+
+      .header-buttons {
+        display: flex;
+        gap: 15px;
+      }
+
+      .btn {
+        padding: 8px 24px;
+        border-radius: 25px;
+        font-size: 15px;
+        cursor: pointer;
+        text-decoration: none;
+      }
+
+      .btn-outline {
+        border: 1px solid #54656f;
+        color: #54656f;
+      }
+
+      .btn-primary {
+        background-color: #25d366;
+        color: white;
+        border: none;
+      }
+
+      /* Main content styles */
+      main {
+        margin-top: 100px;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .group-info {
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .group-logo {
+        width: 200px;
+        height: 200px;
+        margin: 0 auto 20px;
+        border-radius: 50%;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border: none;
+        box-shadow: none;
+      }
+
+      .group-title {
+        font-size: 24px;
+        color: #41525d;
+        margin-bottom: 10px;
+      }
+
+      .group-subtitle {
+        color: #667781;
+        margin-bottom: 30px;
+      }
+
+      .join-button {
+        background-color: #008069;
+        color: white;
+        padding: 10px 30px;
+        border-radius: 25px;
+        text-decoration: none;
+        display: inline-block;
+        margin-bottom: 30px;
+      }
+
+      .download-text {
+        color: #667781;
+        margin-top: 20px;
+      }
+
+      .download-link {
+        color: #0088cc;
+        text-decoration: none;
+      }
+
+      /* Footer styles */
+      footer {
+        background-color: #111b21;
+        color: white;
+        padding: 40px 20px;
+        margin-top: 100px;
+      }
+
+      .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 40px;
+      }
+
+      .footer-logo img {
+        height: 40px;
+        filter: brightness(0) invert(1);
+      }
+
+      .footer-section h3 {
+        color: #fff;
+        margin-bottom: 15px;
+        font-size: 16px;
+      }
+
+      .footer-section ul {
+        list-style: none;
+      }
+
+      .footer-section ul li {
+        margin-bottom: 10px;
+      }
+
+      .footer-section a {
+        color: #8696a0;
+        text-decoration: none;
+        font-size: 14px;
+      }
+
+      @media (max-width: 768px) {
+        nav {
+          display: none;
+        }
+
+        .header-buttons .btn-outline {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body onclick="trackLeadEvent()" >
+    <header>
+      <div class="header-container">
+        <a
+          href="#"
+          class="logo"
+          onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+        >
+          <img decoding="async"
+            src="https://static.whatsapp.net/rsrc.php/yZ/r/JvsnINJ2CZv.svg"
+            alt="WhatsApp"
+          />
+        </a>
+        <nav>
+          <ul>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Funciones</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Privacidad</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Centro de ayuda</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Blog</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Para empresas</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Aplicaciones</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="header-buttons">
+          <a
+            href="#"
+            class="btn btn-outline"
+            onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+            >Iniciar sesión</a
+          >
+          <a
+            href="#"
+            class="btn btn-primary"
+            onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+            >Descargar</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="group-info">
+        <div class="group-logo">
+          <a
+            href="#"
+            onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+          >
+            <img decoding="async"
+              src="https://i.imgur.com/LgaeJf8.jpeg"
+              alt="💎Imperio Esmeralda💎"
+              style="
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                border-radius: 50%;
+                border: none;
+                box-shadow: none;
+              "
+            />
+          </a>
+        </div>
+        <h1 class="group-title">💎Imperio Esmeralda💎</h1>
+        <p class="group-subtitle">✅Plataforma Verificada✅</p>
+        <a
+          href="#"
+          class="join-button"
+          onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+          >Unirme al chat</a
+        >
+        <p class="download-text">¿Aún no tienes WhatsApp?</p>
+        <a
+          href="#"
+          class="download-link"
+          onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+          >Descargar</a
+        >
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section footer-logo">
+          <a
+            href="#"
+            onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+          >
+            <img decoding="async"
+              src="https://static.whatsapp.net/rsrc.php/yZ/r/JvsnINJ2CZv.svg"
+              alt="WhatsApp"
+            />
+          </a>
+        </div>
+        <div class="footer-section">
+          <h3>Lo que hacemos</h3>
+          <ul>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Funciones</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Blog</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Quiénes somos</h3>
+          <ul>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Acerca de nosotros</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Empleos</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Usa WhatsApp</h3>
+          <ul>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Android</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >iPhone</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>¿Necesitas ayuda?</h3>
+          <ul>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Contáctanos</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="redirectToWhatsApp(); trackLeadEvent(); return false;"
+                >Centro de ayuda</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
